@@ -1,0 +1,10 @@
+
+.public-managed-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.public-managed-card{background:#0b1422;border:1px solid #ffffff20;overflow:hidden}
+.public-managed-card>img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.public-managed-card-body{padding:22px}
+.public-managed-card-body>small{font-size:10px;color:#69b9ff;letter-spacing:1px}
+.public-managed-card-body h2{font:600 25px Oswald;margin:12px 0}
+.public-managed-card-body p{font-size:12px;line-height:1.9;color:#aabbd0;white-space:pre-wrap}
+.team-grid{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.team-card>img{aspect-ratio:4/5}

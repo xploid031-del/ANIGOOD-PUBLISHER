@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ru">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="#060a12" name="theme-color"/>
+  <meta content="ANIGOOD — студия ANIMA CUT" name="description"/>
+  <title>
+   Вступление — ANIGOOD
+  </title>
+  <link href="assets/favicon.svg" rel="icon"/>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body id="top">
+  <!-- Заявка — форма вступления в команду. -->
+  <div class="noise">
+  </div>
+  <!-- Шапка сайта: логотип, кнопка мобильного меню и ссылки навигации. -->
+  <header class="header">
+   <a class="brand" href="index.html">
+    <span class="brand-mark">
+     A
+    </span>
+    <span>
+     ANIGOOD
+     <small>
+      ANIMA CUT STUDIO
+     </small>
+    </span>
+   </a>
+   <button aria-expanded="false" aria-label="Открыть меню" class="menu">
+    <i>
+    </i>
+    <i>
+    </i>
+   </button>
+   <!-- Навигация: href указывает на HTML-файл нужной страницы. -->
+   <nav>
+    <a href="index.html">
+     Главная
+    </a>
+    <a href="employees.html">
+     Сотрудники
+    </a>
+    <a href="socials.html">
+     Соцсети
+    </a>
+    <a href="news.html">
+     Новости
+    </a>
+    <a href="projects.html">
+     Проекты
+    </a>
+    <a href="vacancies.html">
+     Вакансии
+    </a>
+    <a class="nav-cta" href="application.html">
+     Вступление ↗
+    </a>
+   </nav>
+  </header>
+  <!-- Основное содержимое именно этой страницы. -->
+  <main>
+   <section class="inner-hero wrap">
+    <div class="eyebrow">
+     <span class="dot">
+     </span>
+     JOIN THE ANIMA CUT CREW
+    </div>
+    <h1>
+     Твоя заявка.
+     <br/>
+     <em>
+      Наше знакомство.
+     </em>
+    </h1>
+    <p>
+     Заполни форму, сохрани заявку и отправь её команде в Discord.
+    </p>
+    <small class="hero-code">
+     APPLICATION / JOIN US
+    </small>
+   </section>
+   <section class="section wrap reveal">
+    <div class="application-layout">
+     <div>
+      <h2 class="application-title">
+       Покажи,
+       <br/>
+       <em>
+        что умеешь.
+       </em>
+      </h2>
+      <p class="application-note">
+       Добавь ссылку на портфолио, расскажи о навыках и укажи направление, которое тебе интересно.
+      </p>
+      <a class="btn ghost" href="https://discord.gg/rdAdKfC3u8" rel="noopener" target="_blank">
+       Открыть Discord ↗
+      </a>
+     </div>
+     <!-- Форма заявки: поля name/age/role/portfolio/about читаются в script.js. -->
+     <form class="application-form" id="applicationForm">
+      <label>
+       Имя или ник
+       <input name="name" placeholder="Как к тебе обращаться?" required=""/>
+      </label>
+      <label>
+       Возраст
+       <input max="99" min="1" name="age" placeholder="Возраст" required="" type="number"/>
+      </label>
+      <label>
+       Направление
+       <select name="role" required="">
+        <option value="">
+         Выбери направление
+        </option>
+        <option>
+         Анимация / motion design
+        </option>
+        <option>
+         Монтаж / видеопродакшн
+        </option>
+        <option>
+         Иллюстрация / дизайн
+        </option>
+        <option>
+         Идеи / сценарии
+        </option>
+        <option>
+         Другое
+        </option>
+       </select>
+      </label>
+      <label>
+       Портфолио или ссылки
+       <input name="portfolio" placeholder="https://..."/>
+      </label>
+      <label>
+       Расскажи о себе
+       <textarea name="about" placeholder="Опыт, навыки, программы, идеи..." required="" rows="5"></textarea>
+      </label>
+      <button class="btn blue" type="submit">
+       Сохранить заявку и открыть Discord ↗
+      </button>
+      <p class="form-hint">
+       Заявка сохранится в TXT-файл. Затем отправь его в Discord студии.
+      </p>
+     </form>
+    </div>
+   </section>
+  </main>
+  <!-- Подвал сайта: бренд, год и быстрые ссылки. -->
+  <footer class="footer">
+   <a href="index.html">
+    ANIGOOD®
+   </a>
+   <small>
+    ANIMA CUT STUDIO · 2026
+   </small>
+   <div>
+    <a href="socials.html">
+     СОЦСЕТИ
+    </a>
+    <a href="vacancies.html">
+     КАРЬЕРА ↗
+    </a>
+    <a href="#top">
+     НАВЕРХ ↑
+    </a>
+   </div>
+  </footer>
+  <!-- Подключение общих интерактивных функций из script.js. -->
+  <script src="script.js">
+  </script>
+ </body>
+</html>
