@@ -1,0 +1,6 @@
+/content/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: no-cache
+
+/assets/uploads/*
+  Access-Control-Allow-Origin: *
